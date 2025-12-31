@@ -1,0 +1,1 @@
+loadstring(game:HttpGet(https://github.com/mykellparedes-creator/Sabscript.git))()
